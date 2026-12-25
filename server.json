@@ -12,12 +12,16 @@
   "remotes": [
     {
       "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=zedexes/ats-hiring-signal-tracker"
+    },
+    {
+      "type": "streamable-http",
       "url": "https://zedexes--ats-hiring-signal-tracker.apify.actor/mcp",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <YOUR_APIFY_API_TOKEN> from console.apify.com (or connect via Apify OAuth)",
-          "isRequired": false,
+          "description": "Bearer <YOUR_APIFY_API_TOKEN> from console.apify.com",
+          "isRequired": true,
           "isSecret": true
         }
       ]

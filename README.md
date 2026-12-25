@@ -1,5 +1,7 @@
 # ATS Jobs & Hiring Signal Tracker — Remote MCP Server
 
+[![ATS Jobs & Hiring Signal Tracker MCP connector](https://glama.ai/mcp/connectors/io.github.zedexes/ats-hiring-signal-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zedexes/ats-hiring-signal-tracker)
+
 Remote **Streamable HTTP Model Context Protocol (MCP)** server for querying **live open jobs, normalized salary bands, 7-day / 30-day hiring velocity, and 140+ B2B software & tech-stack buying signals** directly across **7 major Applicant Tracking Systems (ATS)**:
 
 - **Greenhouse** (US & EU boards)
