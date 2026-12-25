@@ -1,0 +1,9 @@
+runtime: remote
+remoteUrl: https://zedexes--ats-hiring-signal-tracker.apify.actor/mcp
+configSchema:
+  type: object
+  properties:
+    apifyApiToken:
+      type: string
+      title: Apify API Token
+      description: Your Apify API token from console.apify.com (passed as Authorization Bearer header, or connect via Apify OAuth).

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zedexes/ats-hiring-signal-tracker",
+  "title": "ATS Jobs & Hiring Signal Tracker",
+  "description": "Live open jobs, salaries, velocity & 140+ software signals across 7 ATS feeds.",
+  "websiteUrl": "https://apify.com/zedexes/ats-hiring-signal-tracker",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/zedexes/ats-hiring-signal-tracker-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zedexes--ats-hiring-signal-tracker.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <YOUR_APIFY_API_TOKEN> from console.apify.com (or connect via Apify OAuth)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
